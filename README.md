@@ -54,6 +54,19 @@ Lihat catatan tiap rilis di halaman [**Releases**](https://github.com/dhannyjsb/
 
 ---
 
+## ⚠️ Disclaimer
+
+> Aplikasi ini adalah **alat bantu pihak ketiga** dan **tidak berafiliasi** dengan tim
+> pengembang resmi eRapor / Kemendikbud. "eRapor" dan "Dapodik" adalah milik pemiliknya
+> masing-masing.
+>
+> Aplikasi disediakan **apa adanya (as-is)**, tanpa jaminan apa pun. Penggunaan
+> sepenuhnya menjadi tanggung jawab pengguna. Pembuat **tidak bertanggung jawab** atas
+> segala kerugian, kerusakan, atau kehilangan data yang timbul dari penggunaan aplikasi ini.
+> **Selalu backup database sebelum melakukan import.**
+
+---
+
 <div align="center">
 
 Dibuat oleh **[@dhannyjsb](https://github.com/dhannyjsb)** (Kurniawan Ramadhani) · © 2025
