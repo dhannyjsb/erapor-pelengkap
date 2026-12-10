@@ -69,6 +69,6 @@ Lihat catatan tiap rilis di halaman [**Releases**](https://github.com/dhannyjsb/
 
 <div align="center">
 
-Dibuat oleh **[@dhannyjsb](https://github.com/dhannyjsb)** (Kurniawan Ramadhani) · © 2025
+Dibuat oleh **[@dhannyjsb](https://github.com/dhannyjsb)** (Kurniawan Ramadhani) · © 2025–present
 
 </div>
