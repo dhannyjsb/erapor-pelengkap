@@ -1,30 +1,61 @@
-# eRapor Pelengkap
+<div align="center">
 
-Aplikasi desktop (Windows) untuk export/import data pelengkap siswa eRapor SMA
-ke/dari Excel, serta upload alamat & telepon dari file Dapodik. Terhubung ke
-database PostgreSQL eRapor.
+# 📘 eRapor Pelengkap
 
-## Download
+**Export & Import data pelengkap siswa eRapor SMA — lewat Excel, langsung ke PostgreSQL.**
 
-Ambil file `.exe` terbaru di halaman **[Releases](../../releases)**.
+[![Download](https://img.shields.io/github/v/release/dhannyjsb/erapor-pelengkap?label=Download&style=for-the-badge&logo=github)](https://github.com/dhannyjsb/erapor-pelengkap/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](#-syarat)
+[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/8.0)
 
-## Syarat
+</div>
+
+---
+
+## ✨ Apa ini?
+
+Aplikasi desktop Windows untuk mengelola **data pelengkap siswa** (alamat, orang tua/wali,
+asal sekolah, status keluarga, dsb.) pada database **eRapor SMA**. Data bisa ditarik ke
+Excel, diedit massal, lalu dikembalikan ke database — tanpa input satu per satu.
+
+## 🚀 Fitur
+
+| Fitur | Keterangan |
+|-------|-----------|
+| 📤 **Export ke Excel** | Tarik data siswa per semester. Kolom yang boleh diedit disorot, dengan dropdown & proteksi sel otomatis. |
+| 📥 **Import dari Excel** | Simpan kembali ke database. Preview dulu — hanya data yang **benar-benar berubah** yang di-update. |
+| 🏠 **Upload Alamat Dapodik** | Isi alamat & telepon massal dari file export Dapodik (cocokkan via NISN), lengkap dengan RT/RW. |
+| 🔎 **Preview & Validasi** | Setiap perubahan ditampilkan dan divalidasi sebelum disimpan, jadi aman dari salah input. |
+
+## 📦 Download
+
+Ambil versi terbaru di **[halaman Releases »](https://github.com/dhannyjsb/erapor-pelengkap/releases/latest)**
+lalu jalankan file `EraporPelengkap-vX.X.X.exe`.
+
+## 🧩 Syarat
 
 - Windows 64-bit
 - [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)
-- Database eRapor SMA (PostgreSQL) berjalan di komputer/jaringan
+- Database **eRapor SMA (PostgreSQL)** yang sedang berjalan
 
-## Fitur
+## 🛠️ Cara Pakai
 
-- Export data siswa pelengkap ke Excel (dengan dropdown & proteksi kolom)
-- Import perubahan dari Excel kembali ke database (hanya data yang berubah)
-- Upload alamat & telepon dari file export Dapodik
+1. **Jalankan** aplikasi. Buka **⚙️ Pengaturan** bila database ada di komputer/IP lain.
+2. **Pilih semester**, lalu klik **Export** untuk mengunduh data ke Excel.
+3. **Edit** di Excel — hanya pada kolom yang disorot/diizinkan.
+4. Klik **Import**, periksa **preview** perubahan, lalu konfirmasi untuk menyimpan.
+5. (Opsional) Gunakan **Upload Alamat** untuk mengisi alamat & telepon dari file Dapodik.
 
-## Penggunaan
+> 💡 **Tips:** selalu uji di database salinan dulu sebelum dipakai pada data asli.
 
-1. Jalankan aplikasi, atur Host/IP database di menu Pengaturan bila perlu.
-2. Pilih semester, lalu Export untuk mengambil data.
-3. Edit di Excel pada kolom yang diizinkan, lalu Import kembali.
+## 📝 Riwayat Versi
+
+Lihat catatan tiap rilis di halaman [**Releases**](https://github.com/dhannyjsb/erapor-pelengkap/releases).
 
 ---
-© 2025 dhannyjsb (Kurniawan Ramadhani)
+
+<div align="center">
+
+Dibuat oleh **[@dhannyjsb](https://github.com/dhannyjsb)** (Kurniawan Ramadhani) · © 2025
+
+</div>
