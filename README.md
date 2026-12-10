@@ -7,6 +7,7 @@
 [![Download](https://img.shields.io/github/v/release/dhannyjsb/erapor-pelengkap?label=Download&style=for-the-badge&logo=github)](https://github.com/dhannyjsb/erapor-pelengkap/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-64--bit-0078D6?style=for-the-badge&logo=windows)](#-syarat)
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/download/dotnet/8.0)
+[![Downloads](https://img.shields.io/github/downloads/dhannyjsb/erapor-pelengkap/total?label=Total%20Download&style=for-the-badge&logo=github&color=success)](https://github.com/dhannyjsb/erapor-pelengkap/releases)
 
 </div>
 
